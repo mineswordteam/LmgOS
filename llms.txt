@@ -26,4 +26,4 @@
 - [LMG OS social preview](https://mineswordteam.github.io/LmgOS/assets/og.jpg): LMG OS desktop social preview image (1120x630).
 
 ## Latest version
-LMG OS 1.2 (November 19, 2026): Ultimate Security (Alt+F3), USB Guard, LMG Driver, Windows gaming (DXVK, Wine drive mapping), LMG Connector file transfer, new window frame and shutdown animation, online installer. Release notes: https://mineswordteam.github.io/LmgOS/whats-new/
+LMG OS 2.0 — Repair, Customize & Gaming (December 16, 2026): repair mode with backup restore, full customisation (new sidebar and LMG Customize), new Task Manager and Package Manager, LMG Game Center, LMG Driver install, Office apps, LMG Store and LMG Connector fixes, account manager, smoother animations, boot and shutdown animation fixes. Previous: LMG OS 1.2 (November 19, 2026): Ultimate Security (Alt+F3), USB Guard, LMG Driver, Windows gaming (DXVK, Wine drive mapping), LMG Connector file transfer, new window frame and shutdown animation, online installer. Release notes: https://mineswordteam.github.io/LmgOS/whats-new/
